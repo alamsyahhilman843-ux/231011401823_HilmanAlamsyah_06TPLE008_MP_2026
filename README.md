@@ -1,17 +1,90 @@
-# workshophilman_app
+# UTS Mobile Programming
 
-A new Flutter project.
+# 
 
-## Getting Started
+# Soal 1 — Desain Halaman Utama Aplikasi Workshop Kampus
 
-This project is a starting point for a Flutter application.
+# 
 
-A few resources to get you started if this is your first Flutter project:
+# 1\. Sketsa Layout
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+# Tampilan aplikasi menggunakan AppBar di bagian atas dan ListView untuk menampilkan beberapa Card workshop.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# 
+
+# Isi setiap Card:
+
+# \- Judul workshop
+
+# \- Tanggal workshop
+
+# \- Lokasi workshop
+
+# \- Kuota peserta
+
+# \- Tombol daftar
+
+# 
+
+# \---
+
+# 
+
+# 2\. Alasan Pemilihan Widget
+
+# \- Scaffold digunakan sebagai struktur utama aplikasi.
+
+# \- AppBar digunakan untuk menampilkan judul aplikasi.
+
+# \- ListView digunakan agar data bisa di-scroll.
+
+# \- Card digunakan agar tampilan lebih rapi.
+
+# \- Column digunakan untuk menyusun teks secara vertikal.
+
+# \- ElevatedButton digunakan sebagai tombol daftar.
+
+# 
+
+# \---
+
+# 
+
+# 3\. Kesalahan UI yang Dihindari
+
+# 1\. Tampilan terlalu padat sehingga sulit dibaca.
+
+# 2\. Penggunaan warna berlebihan yang membuat tampilan tidak nyaman.
+
+# 
+
+# \---
+
+# 
+
+# 4\. Penjelasan Kenyamanan Baca (UX)
+
+# \- Menggunakan warna yang nyaman dilihat.
+
+# \- Memberikan jarak antar elemen.
+
+# \- Judul dibuat lebih besar dan tebal.
+
+# \- Informasi dipisahkan menggunakan Card.
+
+# \- Tombol daftar dibuat jelas dan mudah digunakan.
+
+# 
+
+# \---
+
+# 
+
+# Soal 2 — Implementasi Flutter
+
+# Kode program terdapat pada file:
+
+# ``` id="a5jlwm"
+
+# lib/main.dart
+
